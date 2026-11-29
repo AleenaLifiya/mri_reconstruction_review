@@ -1,6 +1,6 @@
-# Putting the Slices Together
+# Can a Learned Reconstruction Stand In for an Acquired Image?
 
-Companion resource for the review *Putting the Slices Together: A Critical Review of AI for Image-Domain MRI Reconstruction and Super-Resolution* (manuscript under review).
+Companion resource for the review *Can a Learned Reconstruction Stand In for an Acquired Image? A Critical Review of AI for Image-Domain MRI Reconstruction and Super-Resolution* (manuscript under review).
 
 **Website:** https://aleenalifiya.github.io/mri_reconstruction_review/
 
@@ -15,7 +15,7 @@ The site gives a short summary of the review and a searchable matrix of the 183 
 | [`data/datasets.csv`](data/datasets.csv) | The 40 public datasets and the number of reviewed studies using each |
 | [`data/screening_record.csv`](data/screening_record.csv) | One row per identified record (456): its source, the query it was logged with, the stage it reached, the decision and the reason for exclusion |
 
-The code of the protocol-sensitivity analysis reported in the review is in the `protocol_sensitivity/` folder.
+The code of the protocol-sensitivity analysis reported in the review, with the score of every protocol and the figures, is in [`protocol_sensitivity/`](protocol_sensitivity/). The companion website is https://aleenalifiya.github.io/mri_reconstruction_review/.
 
 ## Search and selection
 
@@ -49,7 +49,8 @@ The database searches were run in July 2026 in Google Scholar, IEEE Xplore, Spri
 
 ```bibtex
 @unpublished{jeffy2026slices,
-  title  = {Putting the Slices Together: A Critical Review of {AI} for
+  title  = {Can a Learned Reconstruction Stand In for an Acquired Image?
+            A Critical Review of {AI} for
             Image-Domain {MRI} Reconstruction and Super-Resolution},
   author = {Jeffy, Aleena Lifiya and Alkhatib, Mohammed Q. and
             Tliba, Marouane and Chetouani, Aladine and Aburaed, Nour},

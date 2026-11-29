@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
-<title>Putting the Slices Together: A Critical Review of AI for Image-Domain MRI Reconstruction and Super-Resolution</title>
+<title>Can a Learned Reconstruction Stand In for an Acquired Image? A Critical Review of AI for Image-Domain MRI Reconstruction and Super-Resolution</title>
 <meta name="description" content="Companion site to a critical review of AI for image-domain MRI reconstruction and super-resolution: a searchable matrix of 183 studies with datasets, settings and code links.">
 <link rel="preload" href="assets/fonts/lmroman10-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
@@ -13,7 +13,7 @@
 <body>
 <a class="skip" href="#matrix">Skip to the research matrix</a>
 <header class="topbar">
-  <a class="brand" href="#top">Putting the Slices Together</a>
+  <a class="brand" href="#top">Can a Learned Reconstruction Stand In?</a>
   <nav aria-label="Main">
     <a href="#summary">Summary</a>
     <a href="#matrix">Research matrix</a>
@@ -25,7 +25,7 @@
 <main id="top">
 <section class="hero">
   <p class="eyebrow">Companion site · Manuscript under review</p>
-  <h1>Putting the Slices Together: A Critical Review of AI for Image-Domain MRI Reconstruction and Super-Resolution</h1>
+  <h1>Can a Learned Reconstruction Stand In for an Acquired Image? A Critical Review of AI for Image-Domain MRI Reconstruction and Super-Resolution</h1>
   <p class="authors">
     <a href="https://orcid.org/0009-0005-8728-2470">Aleena Lifiya Jeffy</a><sup>1,2</sup>,
     <a href="https://orcid.org/0000-0003-4812-614X">Mohammed Q. Alkhatib</a><sup>1</sup>,
@@ -114,6 +114,15 @@
     </ol>
     <figcaption><b>Selection flow.</b> At full text, 28 works were out of scope, 27 used private data only, 17 were reviews, 2 could not be accessed and 1 was not in English</figcaption>
   </figure>
+  <h3>Search queries</h3>
+  <p>The database searches were run in July 2026, limited to 2020 to 2026 and sorted by relevance, and the first 20 result pages of each query and source were inspected. Q1 covers MRI reconstruction and super-resolution as a whole, and Q2 to Q4 add the through-plane settings, which are often described in other terms.</p>
+  <ul class="queries">
+    <li><b>Q1</b> <code>("accelerated MRI reconstruction" OR "fast MRI reconstruction" OR "undersampled MRI reconstruction" OR "MRI super-resolution" OR "slice reconstruction MRI" OR "through-plane MRI super-resolution")</code></li>
+    <li><b>Q2</b> <code>("sparse slices" OR "sparsely acquired slices" OR "sparsely sampled slices") "3D MRI" reconstruction deep learning</code></li>
+    <li><b>Q3</b> <code>("sparse slices" OR "through-plane super-resolution" OR "slice interpolation") MRI "3D reconstruction" "deep learning"</code></li>
+    <li><b>Q4</b> <code>"anisotropic slice to volume reconstruction"</code>, <code>"thick to thin slice reconstruction"</code>, <code>"slice to volume reconstruction"</code> and <code>"inter-slice reconstruction"</code>, each searched as a separate phrase</li>
+  </ul>
+  <p>The <a href="data/screening_record.csv" download>screening record</a> gives, for each of the 456 identified records, its source, the query it was logged with, the stage it reached, the decision and the reason for exclusion. It is also kept in the <a href="https://github.com/AleenaLifiya/mri_reconstruction_review/blob/main/data/screening_record.csv">GitHub repository</a>.</p>
 </section>
 
 <section id="settings">
@@ -217,6 +226,7 @@
   </figure>
   <h3>A score depends on its protocol</h3>
   <p>In the review's sensitivity analysis, one fixed BraTS reconstruction scored from 26.01 to 33.21&nbsp;dB and from 0.785 to 0.948 in SSIM as the region, normalization, implementation and slice averaging changed. An unstated rule for averaging slices can also reverse the ranking of two methods.</p>
+  <p>The code of this analysis, the score of every protocol and the figures for both subjects are in the <a href="https://github.com/AleenaLifiya/mri_reconstruction_review/tree/main/protocol_sensitivity">protocol-sensitivity folder on GitHub</a>.</p>
   <h3>Generated slices need stated confidence</h3>
   <p>A hallucination is a plausible, incorrect structure that the prior adds or removes. Degrading the output and comparing it with the input tests only what was measured, so a missed lesion between acquired slices passes this check. Among the reviewed works, only X-Diffusion formulates conformal prediction intervals.</p>
   <h3>How sparse is too sparse?</h3>
@@ -295,7 +305,7 @@
       <tbody id="rows"></tbody>
     </table>
   </div>
-  <p class="note">Model family is shown where the review assigns a work to a family in its grouped lists. A dash means the work is not grouped there.</p>
+  <p class="note">Model family is shown where the review assigns a work to a family in its grouped lists. A dash means the work is not grouped there. The links lead to each study's publication and, where the study names one, to its code repository. The matrix is also kept in the <a href="https://github.com/AleenaLifiya/mri_reconstruction_review/tree/main/data">GitHub repository</a>.</p>
 </section>
 
 <section id="cite" class="cite">
@@ -304,7 +314,8 @@
   <div class="bib">
     <button type="button" class="btn" id="copy">Copy BibTeX</button>
 <pre id="bibtex">@unpublished{jeffy2026slices,
-  title  = {Putting the Slices Together: A Critical Review of {AI} for
+  title  = {Can a Learned Reconstruction Stand In for an Acquired Image?
+            A Critical Review of {AI} for
             Image-Domain {MRI} Reconstruction and Super-Resolution},
   author = {Jeffy, Aleena Lifiya and Alkhatib, Mohammed Q. and
             Tliba, Marouane and Chetouani, Aladine and Aburaed, Nour},
