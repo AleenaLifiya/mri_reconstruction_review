@@ -13,6 +13,7 @@ The site gives a short summary of the review and a searchable matrix of the 183 
 | [`data/research_matrix.csv`](data/research_matrix.csv) | One row per reviewed study |
 | [`data/research_matrix.json`](data/research_matrix.json) | The same matrix in JSON |
 | [`data/datasets.csv`](data/datasets.csv) | The 40 public datasets and the number of reviewed studies using each |
+| [`data/real_input_sources.csv`](data/real_input_sources.csv) | The 15 through-plane works that test on a real degraded input: the input, whether it comes from a public dataset or in-house acquisitions, and the reference it is compared with |
 | [`data/screening_record.csv`](data/screening_record.csv) | One row per identified record (456): its source, the query it was logged with, the stage it reached, the decision and the reason for exclusion |
 
 The code of the protocol-sensitivity analysis reported in the review, with the score of every protocol and the figures, is in [`protocol_sensitivity/`](protocol_sensitivity/). The companion website is https://aleenalifiya.github.io/mri_reconstruction_review/.

@@ -16,6 +16,7 @@
   <a class="brand" href="#top">Can a Learned Reconstruction Stand In?</a>
   <nav aria-label="Main">
     <a href="#summary">Summary</a>
+    <a href="#real-inputs">Real inputs</a>
     <a href="#matrix">Research matrix</a>
     <a href="#cite">Cite</a>
     <a href="https://github.com/AleenaLifiya/mri_reconstruction_review">GitHub</a>
@@ -81,6 +82,7 @@
     <li><a href="#efficiency">9 Computational efficiency</a></li>
     <li><a href="#discussion">10 Discussion</a></li>
     <li><a href="#conclusion">11 Conclusion</a></li>
+    <li><a href="#real-inputs">Real degraded inputs</a></li>
     <li><a href="#matrix">Research matrix</a></li>
   </ol>
 </aside>
@@ -265,6 +267,35 @@
 </section>
 </div>
 </div>
+
+<section id="real-inputs" class="real-inputs">
+  <h2>Where the real degraded inputs come from</h2>
+  <p>Most through-plane works train and test on degradation simulated from a public dataset. Of the 34 through-plane works, 15 also test on a degraded scan that was acquired as such. The table gives the source of that scan. In 10 of the 15 works it comes only from the authors' own clinical or research acquisitions, 3 combine in-house and public scans, and 2 use public data only. The public datasets the matrix lists for these works are often used only to simulate training pairs, so they are not always the source of the real input. Only 7 of the 15 works compare the real input with a reference, such as a separately acquired dense scan of the same subject.</p>
+  <div class="table-wrap booktabs">
+  <table class="real-table">
+    <caption><b>Real degraded inputs in the 15 through-plane works that use one.</b> Sorted by source, public first. <a href="data/real_input_sources.csv" download>Download as CSV</a></caption>
+    <thead><tr><th scope="col">Study</th><th scope="col">Setting</th><th scope="col">Real degraded input</th><th scope="col">Source</th><th scope="col">Reference for the real input</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="https://doi.org/10.1109/isbi60581.2025.10980952">Zhu et al. (2025b)</a></th><td>Thick-to-thin</td><td>Thick-slice (5.2 mm) infant scans of 115 subjects</td><td><span class="src-tag">Public</span> CBCP</td><td>Separately acquired 0.8-mm thin-slice scan of the same infant</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1007/978-3-031-42508-0_19">Iddrisu et al. (2023)</a></th><td>Through-plane, type not stated</td><td>Routine clinical glioma scans</td><td><span class="src-tag">Public</span> BraTS 2021 (released resampled to 1-mm isotropic)</td><td>None</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1126/sciadv.add3607">Iglesias et al. (2023a)</a></th><td>Sparse-to-dense, Thick-to-thin</td><td>5-mm axial FLAIR and other clinical scans of heterogeneous resolution</td><td><span class="src-tag">Public and in-house</span> Public: ADNI (on application), BraTS, ATLAS; in-house: clinical scans of Massachusetts General Hospital</td><td>Separately acquired 1-mm MPRAGE (ADNI), compared through regional brain volumes</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1109/TMI.2023.3236216">Xu et al. (2023)</a></th><td>Slice-to-volume</td><td>Motion-corrupted multi-stack scans of 10 neonates and 20 fetuses</td><td><span class="src-tag">Public and in-house</span> Public: dHCP (neonates); in-house: clinical fetal scans</td><td>None</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1007/978-3-032-05169-1_53">Benisty et al. (2025)</a></th><td>Slice-to-volume</td><td>Sagittal T1 brain scans with 1.25-mm slices; coronal and axial abdominal scans with 5-mm slices</td><td><span class="src-tag">Public and in-house</span> Public: OASIS-1 (brain); in-house: crohn&#x27;s disease abdominal MRI of 115 patients</td><td>None</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1007/978-3-031-73284-3_17">Wang et al. (2025c)</a></th><td>Thick-to-thin</td><td>Over 450 clinical 2D T1 scans with 4.4-mm slices</td><td><span class="src-tag">In-house</span> Clinical brain MRI</td><td>Separately acquired 3D 1-mm T1 of the same subject</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1148/radiol.220522">Iglesias et al. (2023b)</a></th><td>Thick-to-thin</td><td>Portable 0.064-T T1 and T2 scans (1.6 x 1.6 x 5 mm) of 24 patients</td><td><span class="src-tag">In-house</span> Clinical low-field test set</td><td>Separately acquired 1.5-3 T scan of the same patient, compared through regional brain volumes</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1109/TMI.2022.3142610">Sui et al. (2022)</a></th><td>Thick-to-thin, Slice-to-volume</td><td>Three short-duration scans of each of 15 subjects</td><td><span class="src-tag">In-house</span> Clinical scans</td><td>Direct high-resolution acquisition, for comparison</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1109/tmi.2024.3483109">Zhao et al. (2024)</a></th><td>Thick-to-thin, In-plane super-resolution</td><td>Axial T2 prostate scans with 3.6-mm slice spacing</td><td><span class="src-tag">In-house</span> Prostate MRI</td><td>Separately acquired coronal scan, as a visual reference</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1109/jbhi.2025.3638989">Huang et al. (2025a)</a></th><td>Slice-to-volume</td><td>Thick-slice fetal stacks from three scan axes, 195 subjects</td><td><span class="src-tag">In-house</span> Clinical fetal MRI from three hospitals</td><td>Reconstruction of the acquired stacks by PAK-SRR</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1109/ISBI53787.2023.10230678">Zhang et al. (2023)</a></th><td>Thick-to-thin</td><td>Anisotropic 7-T brain volumes</td><td><span class="src-tag">In-house</span> 7-T brain MRI</td><td>None</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1007/s00371-023-02938-3">Huang et al. (2023b)</a></th><td>Thick-to-thin</td><td>Real-world 2D T1 brain scans</td><td><span class="src-tag">In-house</span> SnaTa (on request)</td><td>None</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1007/978-3-030-87231-1_42">Sui et al. (2021)</a></th><td>Thick-to-thin, Slice-to-volume</td><td>Three 2-mm T2 fast spin-echo stacks of each of 10 children</td><td><span class="src-tag">In-house</span> Clinical paediatric scans</td><td>None</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1016/j.bspc.2025.109308">Zhang et al. (2026a)</a></th><td>Sparse-to-dense, Thick-to-thin</td><td>Axial 1.5-T T1 brain scans with 6-mm slices</td><td><span class="src-tag">In-house</span> Clinical brain MRI</td><td>None</td></tr>
+      <tr><th scope="row"><a href="https://doi.org/10.1007/978-3-032-05169-1_56">Choi et al. (2025)</a></th><td>Through-plane, type not stated</td><td>T2 brain scan with 4-mm slices of one subject</td><td><span class="src-tag">In-house</span> Clinical brain MRI</td><td>None</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Public datasets with real anisotropic or thick-slice scans in these works: CBCP (paired thick- and thin-slice infant scans), ADNI (thick-slice FLAIR with a 1-mm MPRAGE of the same subject), dHCP (neonatal multi-stack scans) and OASIS-1 (sagittal T1 with 1.25-mm slices). BraTS and ATLAS hold routine clinical scans, released after resampling.</p>
+</section>
 
 <section id="matrix" class="matrix">
   <div class="matrix-head">
