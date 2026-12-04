@@ -49,9 +49,9 @@
   </div>
   <dl class="stats">
     <div><dd>183</dd><dt>studies reviewed</dt></div>
-    <div><dd>40</dd><dt>public datasets</dt></div>
+    <div><dd>41</dd><dt>public datasets</dt></div>
     <div><dd>34</dd><dt>address a through-plane setting</dt></div>
-    <div><dd>31</dd><dt>test a real degraded input</dt></div>
+    <div><dd>30</dd><dt>test a real degraded input</dt></div>
     <div><dd>58</dd><dt>release code</dt></div>
   </dl>
 </section>
@@ -61,7 +61,7 @@
   <figure>
     <picture>
       <source media="(max-width: 760px)" srcset="assets/graphical_abstract_phone.svg">
-      <img src="assets/graphical_abstract.svg" width="1338" height="542" alt="Graphical abstract in four panels. Short scans lose slices, so a model estimates the slices that were never acquired. The review covers 183 studies from 456 records, six reconstruction settings, 40 datasets and seven deep learning families. 92 studies address in-plane super-resolution, 47 accelerated acquisition and 34 through-plane settings. 58 release code, 31 test a real degraded input and 30 report cost. 11 evaluate a downstream task, 7 uncertainty, 7 an anatomical measure and 3 include a reader study. The field needs shared real benchmarks, clinically grounded evaluation, calibrated confidence and complete reporting.">
+      <img src="assets/graphical_abstract.svg" width="1338" height="542" alt="Graphical abstract in four panels. Short scans lose slices, so a model estimates the slices that were never acquired. The review covers 183 studies from 456 records, six reconstruction settings, 41 datasets and seven deep learning families. 92 studies address in-plane super-resolution, 47 accelerated acquisition and 34 through-plane settings. 58 release code, 30 test a real degraded input and 30 report cost. 11 evaluate a downstream task, 7 uncertainty, 7 an anatomical measure and 3 include a reader study. The field needs shared real benchmarks, clinically grounded evaluation, calibrated confidence and complete reporting.">
     </picture>
     <figcaption><a href="assets/graphical_abstract.svg" download>Download the graphical abstract (SVG)</a></figcaption>
   </figure>
@@ -97,7 +97,7 @@
   <h3>What the review contributes</h3>
   <ul class="points">
     <li>A corpus of 183 works, appraised as machine learning studies and classified by setting, source of the degraded input and supervision.</li>
-    <li>An inventory of 40 datasets and a taxonomy of classical interpolation and seven deep learning families.</li>
+    <li>An inventory of 41 datasets and a taxonomy of classical interpolation and seven deep learning families.</li>
     <li>An analysis of reported results: which scores can be compared and how methods behave across datasets and organs.</li>
     <li>A synthesis of validation through downstream tasks, clinical readers, anatomical measurements and uncertainty.</li>
     <li>An account of computational cost and code availability, with a reporting checklist.</li>
@@ -139,7 +139,7 @@
   </figure>
   <p>A factor <i>r</i> states how much is removed. With 12 dense positions and every fourth one acquired, <i>r</i> = 4 and 75&nbsp;% of the positions are unobserved. Equal factors in different settings can differ in difficulty, because they remove different information. The problem is ill-posed, since many dense volumes are consistent with one input, so whatever a model returns beyond the measurements is an estimate.</p>
   <h3>Where the degraded input comes from</h3>
-  <p>Most works degrade released magnitude images. 137 use simulated inputs only, 27 use simulated and real inputs, and 4 use real inputs only. Real acquisitions enter 15 of the 34 through-plane works, 12 of the 92 in-plane works and 4 of the 47 accelerated works.</p>
+  <p>Most works degrade released magnitude images. 138 use simulated inputs only, 26 use simulated and real inputs, and 4 use real inputs only. Real acquisitions enter 15 of the 34 through-plane works, 11 of the 92 in-plane works and 4 of the 47 accelerated works.</p>
   <figure class="fig">
     <div id="source-chart" class="bars"></div>
     <figcaption><b>Source of the degraded input.</b> Number of the 183 reviewed works</figcaption>
@@ -160,15 +160,15 @@
 
 <section id="datasets">
   <h2><span>5</span>Datasets</h2>
-  <p>The 183 works use 40 public datasets. Five of them (IXI, fastMRI Brain, the BraTS family, fastMRI Knee and the Human Connectome Project) account for 73&nbsp;% of the 290 paper-dataset associations, and 15 datasets are used by exactly one work. Twenty-three datasets are brain datasets, used by 150 works, against 5 datasets and 39 works for the knee and 4 datasets and 8 works for the heart.</p>
+  <p>The 183 works use 41 public datasets. Five of them (IXI, fastMRI Brain, the BraTS family, fastMRI Knee and the Human Connectome Project) account for 72&nbsp;% of the 294 dataset uses (one use is one work using one dataset), and 15 datasets are used by exactly one work. Twenty-three datasets are brain datasets, used by 152 works, against 5 datasets and 38 works for the knee and 4 datasets and 8 works for the heart.</p>
   <figure class="fig">
     <div id="dataset-chart" class="bars"></div>
-    <figcaption><b>Most used datasets.</b> Reviewed works per dataset. The <a href="data/datasets.csv" download>full list</a> gives all 40</figcaption>
+    <figcaption><b>Most used datasets.</b> Reviewed works per dataset. The <a href="data/datasets.csv" download>full list</a> gives all 41</figcaption>
   </figure>
   <ul class="points">
-    <li><strong>Cohort documentation.</strong> For 99 of the 290 associations, the release does not describe its cohort.</li>
-    <li><strong>Health status.</strong> Of the other 191, 59&nbsp;% fall on healthy-volunteer cohorts and 39&nbsp;% on disease-defined cohorts, half of which are glioma.</li>
-    <li><strong>Geography.</strong> At least 229 associations (79&nbsp;%) come from North America or Europe, and no dataset comes from Africa or South America.</li>
+    <li><strong>Cohort documentation.</strong> For 95 of the 294 dataset uses, the release does not describe its cohort.</li>
+    <li><strong>Health status.</strong> Of the other 199, 57.8&nbsp;% fall on healthy-volunteer cohorts, 40.7&nbsp;% on disease-defined cohorts, about half of which are glioma, and 1.5&nbsp;% on a population sample.</li>
+    <li><strong>Geography.</strong> 231 of the 294 dataset uses (79&nbsp;%) come from datasets acquired in North America or Europe, and no dataset comes from Africa or South America.</li>
     <li><strong>Supervision.</strong> 157 works use paired training, and for 81.8&nbsp;% of all works it is the only training signal. It needs a reference for every degraded input, which ties it to simulated data.</li>
   </ul>
 </section>
@@ -198,7 +198,7 @@
   <h2><span>7</span>Evaluation</h2>
   <p>PSNR aggregates the error of every voxel, SSIM the agreement of local structure, and LPIPS the distance between learned features. Masked and unmasked scores can differ considerably, so a score needs its region stated.</p>
   <p>Absolute scores cannot be compared across studies, because subjects, degradation operators, normalization and metric implementations differ. The rate at which a method degrades is more informative, and it depends on the data: HocMRI loses 3.51&nbsp;dB per doubling of the factor on IXI, 1.56&nbsp;dB on M4Raw and 0.97&nbsp;dB on fastMRI.</p>
-  <p>77 works evaluate on two or more datasets. Of these, 52 stay within one organ, 48 of them in the brain, and 24 span several anatomies. Within a study, PSNR is higher for the brain than the knee in 14 of 17 usable pairs, and SSIM in all 16 that report it.</p>
+  <p>77 works evaluate on two or more datasets. Of these, 53 stay within one organ, 49 of them in the brain, and 24 span several anatomies; most multi-organ works train a separate model for each organ. Within a study, PSNR is higher for the brain than the knee in 15 of 18 pairs, and SSIM in all 17 that report it, under every training design.</p>
 </section>
 
 <section id="validation">

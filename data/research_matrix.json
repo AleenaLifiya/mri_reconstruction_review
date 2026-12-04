@@ -219,10 +219,10 @@
    "In-plane super-resolution"
   ],
   "through_plane": false,
-  "source": "Simulated and real",
+  "source": "Simulated",
   "degradation": "artificial in-plane undersampling; operator not stated",
   "factors": "10, 16, 25 undersampling factors",
-  "reference": "fully sampled/deformed source for synthetic data; no HR reference for real dynamic test",
+  "reference": "fully sampled/deformed source for synthetic data; in-house dynamic test scans are also artificially undersampled before input",
   "supervision": [
    "Paired"
   ],
@@ -2701,15 +2701,9 @@
   "input": "single image",
   "datasets": [
    "FeTA (fetal)",
-   "fastMRI Brain",
-   "fastMRI Knee"
+   "fastMRI Prostate"
   ],
-  "families": [
-   "CNN and encoder-decoder",
-   "GAN",
-   "State-space and Mamba",
-   "Transformer and attention"
-  ],
+  "families": [],
   "code": true,
   "code_url": "",
   "code_note": "The paper states github/MRISR, which is an incomplete address",

@@ -1,8 +1,8 @@
 ﻿Dataset,Anatomy,Modalities,Reviewed works using it
 IXI,Brain,"T1, T2, PD, MRA, DWI",73
-fastMRI Brain,Brain,"T1, T1post, T2, FLAIR",44
+fastMRI Brain,Brain,"T1, T1post, T2, FLAIR",43
 BraTS family,Brain,"T1, T1ce, T2, FLAIR",39
-fastMRI Knee,Knee,"Cor PD, Cor PD-FS, Sag T2",34
+fastMRI Knee,Knee,"Cor PD, Cor PD-FS, Sag T2",33
 HCP (Lifespan),Brain,"HCP-YA/A/D, dHCP, BCP",23
 OASIS,Brain,T1,7
 ADNI,Brain,"T1, FLAIR, T2, GRE, DTI, ASL",6
@@ -38,4 +38,5 @@ Siar,Brain,,1
 Stanford 2D FSE,Knee,,1
 SuperMUDI 2020,Brain,diffusion,1
 TCIA,Other,repository,1
+fastMRI Prostate,Other,"T2, DWI",1
 mridata.org,Other,repository,1
