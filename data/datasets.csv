@@ -6,8 +6,8 @@ HCP (Lifespan),Brain,"HCP-YA/A/D, dHCP, BCP",23
 fastMRI Brain,Brain,"T1, T1post, T2, FLAIR",20
 ADNI,Brain,"T1, FLAIR, T2, GRE, DTI, ASL",7
 OASIS,Brain,T1,7
+SKM-TEA,Knee,qDESS,7
 Kirby21,Brain,"MPRAGE, FLAIR, DTI",6
-SKM-TEA,Knee,qDESS,6
 ACDC,Heart,cine,5
 ALVIN,Brain,T1,5
 Calgary-Campinas,Brain,T1 (12-channel),5

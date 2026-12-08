@@ -741,7 +741,9 @@
    "Paired"
   ],
   "input": "multi-coil knee qDESS",
-  "datasets": [],
+  "datasets": [
+   "SKM-TEA"
+  ],
   "families": [],
   "code": true,
   "code_url": "https://github.com/StanfordMIMI/skm-tea",
